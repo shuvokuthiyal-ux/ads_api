@@ -1,1 +1,7 @@
-
+{
+  "ads_on": true,
+  "admob_banner": true,
+  "admob_native": true,
+  "facebook_native": false,
+  "admob_interstitial": true
+}
